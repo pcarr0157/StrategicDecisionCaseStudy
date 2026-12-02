@@ -1,0 +1,17 @@
+{
+  "mean_signal_value_m": 0.47396325583065746,
+  "mean_oracle_gap_m": 2.9920058661237086,
+  "paired_probability_S3_beats_partner": 0.1625,
+  "paired_probability_S1_beats_partner": 0.1815,
+  "paired_probability_S3_beats_own": 0.7335,
+  "action_counts_with_signal": {
+    "Hold": 1448,
+    "Expand": 298,
+    "Abandon": 254
+  },
+  "action_counts_no_signal": {
+    "Hold": 1746,
+    "Abandon": 254
+  },
+  "n": 2000
+}

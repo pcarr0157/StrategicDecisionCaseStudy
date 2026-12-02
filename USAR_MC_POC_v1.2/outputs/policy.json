@@ -1,0 +1,231 @@
+{
+  "signal_policy": {
+    "(True, True, True, '+', '-')": {
+      "action": "Hold",
+      "count": 735,
+      "means": {
+        "Expand": 41.762285361593015,
+        "Hold": 43.461469134812866,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, True, '-', '+')": {
+      "action": "Hold",
+      "count": 513,
+      "means": {
+        "Expand": 23.958913877532872,
+        "Hold": 41.187404811328065,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, True, '-', '-')": {
+      "action": "Hold",
+      "count": 477,
+      "means": {
+        "Expand": 15.074528579184008,
+        "Hold": 38.862070749157226,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, True, False, '-', '-')": {
+      "action": "Abandon",
+      "count": 130,
+      "means": {
+        "Expand": -18.854295263822834,
+        "Hold": -12.95045477445412,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, False, '+', '+')": {
+      "action": "Hold",
+      "count": 332,
+      "means": {
+        "Expand": 28.763043068851275,
+        "Hold": 42.300089941521925,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, False, '-', '+')": {
+      "action": "Hold",
+      "count": 473,
+      "means": {
+        "Expand": -0.7919681961480552,
+        "Hold": 36.272210198777046,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, False, '+', '-')": {
+      "action": "Hold",
+      "count": 301,
+      "means": {
+        "Expand": 23.438374709752953,
+        "Hold": 40.841705256023296,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, True, False, '-', '+')": {
+      "action": "Abandon",
+      "count": 159,
+      "means": {
+        "Expand": -10.434137817521007,
+        "Hold": -12.531252965655165,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, False, '-', '-')": {
+      "action": "Hold",
+      "count": 470,
+      "means": {
+        "Expand": -5.921976100559876,
+        "Hold": 32.35927107237268,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, True, False, '+', '-')": {
+      "action": "Abandon",
+      "count": 155,
+      "means": {
+        "Expand": 10.939668830089301,
+        "Hold": -13.150425048530757,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, True, '+', '+')": {
+      "action": "Expand",
+      "count": 642,
+      "means": {
+        "Expand": 51.63471222598591,
+        "Hold": 47.22873939181423,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, False, False, '-', '+')": {
+      "action": "Hold",
+      "count": 134,
+      "means": {
+        "Expand": -3.9689786706178896,
+        "Hold": 37.97964407111907,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, False, False, '+', '+')": {
+      "action": "Hold",
+      "count": 50,
+      "means": {
+        "Expand": 25.314391441862934,
+        "Hold": 41.038551604839505,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, False, False, '-', '-')": {
+      "action": "Hold",
+      "count": 121,
+      "means": {
+        "Expand": -17.062932160921438,
+        "Hold": 30.2555265229679,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, False, False, '-', '-')": {
+      "action": "Abandon",
+      "count": 33,
+      "means": {
+        "Expand": -36.411493678474464,
+        "Hold": -12.70423898769779,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, True, False, '+', '+')": {
+      "action": "Abandon",
+      "count": 151,
+      "means": {
+        "Expand": 21.134637037584426,
+        "Hold": -13.289090073712293,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, False, False, '+', '-')": {
+      "action": "Hold",
+      "count": 62,
+      "means": {
+        "Expand": 10.965130272323663,
+        "Hold": 36.50535866466846,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, False, False, '+', '+')": {
+      "action": "Abandon",
+      "count": 18,
+      "means": {
+        "Expand": -3.155033383326765,
+        "Hold": -13.346363503696182,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, False, False, '+', '-')": {
+      "action": "Abandon",
+      "count": 21,
+      "means": {
+        "Expand": -9.115049920719864,
+        "Hold": -12.477090111900267,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, False, False, '-', '+')": {
+      "action": "Abandon",
+      "count": 23,
+      "means": {
+        "Expand": -26.01577037241848,
+        "Hold": -13.163356368084267,
+        "Abandon": -0.9009009009009008
+      }
+    }
+  },
+  "baseline_policy": {
+    "(True, True, True)": {
+      "action": "Hold",
+      "count": 2367,
+      "means": {
+        "Expand": 35.20331133979677,
+        "Hold": 43.06353059534917,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, True, False)": {
+      "action": "Abandon",
+      "count": 595,
+      "means": {
+        "Expand": 1.305701788329885,
+        "Hold": -12.976465253564756,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, True, False)": {
+      "action": "Hold",
+      "count": 1576,
+      "means": {
+        "Expand": 8.53194883404384,
+        "Hold": 37.24784008292195,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(True, False, False)": {
+      "action": "Hold",
+      "count": 367,
+      "means": {
+        "Expand": -1.7735702571037524,
+        "Hold": 35.60068346664983,
+        "Abandon": -0.9009009009009008
+      }
+    },
+    "(False, False, False)": {
+      "action": "Abandon",
+      "count": 95,
+      "means": {
+        "Expand": -21.559459570424014,
+        "Hold": -12.886847562909496,
+        "Abandon": -0.9009009009009008
+      }
+    }
+  }
+}

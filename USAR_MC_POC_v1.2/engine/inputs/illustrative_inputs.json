@@ -1,0 +1,43 @@
+{
+  "model_id": "USAR-DQ-001-DET-v1.0",
+  "status": "ALL PROJECT INPUTS ILLUSTRATIVE (A), NOT USAR FORECASTS OR CONTRACT TERMS",
+  "base_year": 2026,
+  "start_year": 2027,
+  "end_year": 2036,
+  "gate_year": 2027,
+  "discount_rate_real": 0.11,
+  "cash_tax_rate": 0.25,
+  "tax_depreciation_life_years": 7,
+  "working_capital_pct_revenue": 0.14,
+  "partner_access_assumed": true,
+  "site_permitted_assumed": true,
+  "partner_compliance_assumed": true,
+  "max_incremental_gate_capex_m": 85.0,
+  "note": "One normalized qualified REO-equivalent product; tonnes are NOT bulk TREO, Dy/Tb alone, magnet tonnes, or directly convertible to each other. Phase I restricted product is separately shown for audit and entirely excluded from open-market feed. Costs and realized prices are synthetic and are not financial guidance.",
+  "market": {
+    "2027": {"restricted_phase1_t": 2000, "third_party_gross_t": 330, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 230, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 27000, "affiliate_foregone_external_contribution_per_t": 22000, "qualified_demand_t": 250, "base_price_per_kg": 109, "non_china_premium_per_kg": 22, "delivery_cost_per_sale_t": 2200},
+    "2028": {"restricted_phase1_t": 2150, "third_party_gross_t": 410, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 270, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 27300, "affiliate_foregone_external_contribution_per_t": 22300, "qualified_demand_t": 390, "base_price_per_kg": 109, "non_china_premium_per_kg": 22, "delivery_cost_per_sale_t": 2250},
+    "2029": {"restricted_phase1_t": 2300, "third_party_gross_t": 510, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 340, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 27600, "affiliate_foregone_external_contribution_per_t": 22600, "qualified_demand_t": 530, "base_price_per_kg": 110, "non_china_premium_per_kg": 22, "delivery_cost_per_sale_t": 2300},
+    "2030": {"restricted_phase1_t": 2450, "third_party_gross_t": 610, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 410, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 27900, "affiliate_foregone_external_contribution_per_t": 22900, "qualified_demand_t": 660, "base_price_per_kg": 111, "non_china_premium_per_kg": 21, "delivery_cost_per_sale_t": 2350},
+    "2031": {"restricted_phase1_t": 2600, "third_party_gross_t": 700, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 470, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 28200, "affiliate_foregone_external_contribution_per_t": 23200, "qualified_demand_t": 740, "base_price_per_kg": 112, "non_china_premium_per_kg": 20, "delivery_cost_per_sale_t": 2400},
+    "2032": {"restricted_phase1_t": 2750, "third_party_gross_t": 760, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 520, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 28500, "affiliate_foregone_external_contribution_per_t": 23500, "qualified_demand_t": 790, "base_price_per_kg": 112, "non_china_premium_per_kg": 19, "delivery_cost_per_sale_t": 2450},
+    "2033": {"restricted_phase1_t": 2900, "third_party_gross_t": 820, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 560, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 28800, "affiliate_foregone_external_contribution_per_t": 23800, "qualified_demand_t": 835, "base_price_per_kg": 113, "non_china_premium_per_kg": 18, "delivery_cost_per_sale_t": 2500},
+    "2034": {"restricted_phase1_t": 3050, "third_party_gross_t": 850, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 600, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 29100, "affiliate_foregone_external_contribution_per_t": 24100, "qualified_demand_t": 860, "base_price_per_kg": 113, "non_china_premium_per_kg": 17, "delivery_cost_per_sale_t": 2550},
+    "2035": {"restricted_phase1_t": 3200, "third_party_gross_t": 900, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 630, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 29400, "affiliate_foregone_external_contribution_per_t": 24400, "qualified_demand_t": 880, "base_price_per_kg": 113, "non_china_premium_per_kg": 16, "delivery_cost_per_sale_t": 2600},
+    "2036": {"restricted_phase1_t": 3300, "third_party_gross_t": 940, "third_party_rights_fraction": 0.90, "third_party_spec_fraction": 0.93, "affiliate_unencumbered_gross_t": 650, "affiliate_rights_fraction": 0.90, "affiliate_spec_fraction": 0.95, "third_party_feed_cost_per_t": 29700, "affiliate_foregone_external_contribution_per_t": 24700, "qualified_demand_t": 900, "base_price_per_kg": 113, "non_china_premium_per_kg": 15, "delivery_cost_per_sale_t": 2650}
+  },
+  "strategies": {
+    "S0": {"name": "Defer / common baseline", "capex_m": {}, "capex_service_year": {}, "qualification_m": {}, "other_cash_cost_m": {}, "net_salvage_m": {}, "residual_value_2036_m": 0, "routes": []},
+    "S1": {"name": "Own now", "capex_m": {"2027": 38, "2028": 54}, "capex_service_year": {"2027": 2029, "2028": 2029}, "qualification_m": {"2027": 4, "2028": 3, "2029": 2}, "other_cash_cost_m": {}, "net_salvage_m": {}, "residual_value_2036_m": 14,
+      "routes": [{"id":"owned", "start_year":2029, "end_year":2036, "capacity_input_tpa":940, "utilization_by_operating_year":[0.58,0.75,0.84,0.88], "recovery_fraction":0.91, "qualified_acceptance_fraction":0.92, "variable_cost_per_input_t":17000, "fixed_operating_cost_m_per_year":9.0, "reservation_fee_m_per_year":0}]},
+    "S2": {"name": "Partner / reserve", "capex_m": {}, "capex_service_year": {}, "qualification_m": {"2027": 3, "2028": 2.5}, "other_cash_cost_m": {"2027": 5}, "net_salvage_m": {}, "residual_value_2036_m": 0,
+      "routes": [{"id":"partner", "start_year":2028, "end_year":2036, "capacity_input_tpa":690, "utilization_by_operating_year":[0.90], "recovery_fraction":0.88, "qualified_acceptance_fraction":0.90, "variable_cost_per_input_t":30000, "fixed_operating_cost_m_per_year":1.2, "reservation_fee_m_per_year":3.2}]},
+    "S3": {"name": "Stage / hybrid (gate choice)", "common_capex_m":{"2027":7}, "common_capex_service_year":{"2027":2027}, "common_qualification_m":{"2027":2.5}, "branches": {
+      "Expand": {"capex_m":{"2028":40,"2029":39}, "capex_service_year":{"2028":2030,"2029":2030}, "qualification_m":{"2028":3,"2029":3}, "other_cash_cost_m":{}, "net_salvage_m":{}, "residual_value_2036_m":12,
+        "routes": [{"id":"bridge_partner","start_year":2028,"end_year":2030,"capacity_input_tpa":330,"utilization_by_operating_year":[0.88],"recovery_fraction":0.88,"qualified_acceptance_fraction":0.90,"variable_cost_per_input_t":30000,"fixed_operating_cost_m_per_year":0.6,"reservation_fee_m_per_year":1.5}, {"id":"owned_expansion","start_year":2030,"end_year":2036,"capacity_input_tpa":940,"utilization_by_operating_year":[0.55,0.74,0.84,0.88],"recovery_fraction":0.91,"qualified_acceptance_fraction":0.92,"variable_cost_per_input_t":17000,"fixed_operating_cost_m_per_year":9.0,"reservation_fee_m_per_year":0}]},
+      "Hold": {"capex_m":{}, "capex_service_year":{}, "qualification_m":{"2028":1.8}, "other_cash_cost_m":{}, "net_salvage_m":{}, "residual_value_2036_m":1.0,
+        "routes": [{"id":"small_partner","start_year":2028,"end_year":2036,"capacity_input_tpa":420,"utilization_by_operating_year":[0.88],"recovery_fraction":0.88,"qualified_acceptance_fraction":0.90,"variable_cost_per_input_t":31000,"fixed_operating_cost_m_per_year":0.7,"reservation_fee_m_per_year":1.8}]},
+      "Abandon": {"capex_m":{}, "capex_service_year":{}, "qualification_m":{}, "other_cash_cost_m":{"2028":2.5}, "net_salvage_m":{"2028":1.5}, "residual_value_2036_m":0, "routes":[]}
+    }}
+  }
+}

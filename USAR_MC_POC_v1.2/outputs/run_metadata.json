@@ -1,0 +1,10 @@
+{
+  "train_paths": 5000,
+  "heldout_paths": 2000,
+  "training_seed": 2026111701,
+  "evaluation_seed": 2026111702,
+  "drivers": 20,
+  "pricing_scope": "illustrative oxide equivalent, no SIIE Phase I stream",
+  "policy_information": "partner and permit plus observed CAPEX affordability flags; noisy technical/commercial binary 2027 signals",
+  "source_engine": "USAR v1.0 deterministic and v1.1 uncertainty"
+}

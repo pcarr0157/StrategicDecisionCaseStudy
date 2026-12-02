@@ -1,0 +1,511 @@
+{
+  "model_id": "USAR-DQ-001-UQ-v1.1",
+  "extends_deterministic_model": "USAR-DQ-001-DET-v1.0",
+  "date": "2026-11-16",
+  "evidence_class": "A — every numerical distribution, probability, correlation loading, event impact and scenario is an uncalibrated illustrative assumption",
+  "model_scope": "One normalized oxide-equivalent proxy, consolidated incremental 2026-real Group cash flows, annual 2027-2036. The Phase I encumbered feed remains ineligible for unrestricted sales.",
+  "independent_root_factors": {
+    "TECH": "Technical execution, process performance, integration, commissioning",
+    "SUPPLY": "Supply security, logistics, specification and unencumbered material rights",
+    "DEMAND": "Customer market demand and commercial acceptance",
+    "POLICY": "Export rules, provenance, trade restrictions and strategic scarcity",
+    "PARTNER": "Third-party processing ecosystem and counterparty reliability",
+    "COMP": "Competing supply commissioning and capacity emergence",
+    "MACRO": "General cost inflation and macroeconomic demand pressure"
+  },
+  "copula_rule": "Z_driver = sum_k loading(driver,k)*Z_root_k + sqrt(1-sum(loadings^2))*epsilon_driver; Z_root and epsilons independent standard normal. Correlation is dot(loadings_i,loadings_j) for different drivers; diagonal is one. Marginal quantile transform yields specified non-Gaussian distributions. Correlations are in latent-Gaussian space, not guaranteed Pearson correlations of transformed outcomes.",
+  "drivers": [
+    {
+      "id": "FEED_GROSS",
+      "target": "Third-party and unencumbered affiliate gross feed (relative multiplier)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.72,
+        "mode": 1.0,
+        "max": 1.24
+      },
+      "latent_loadings": {
+        "SUPPLY": 0.72,
+        "TECH": 0.18,
+        "POLICY": 0.18
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "More reliable available material improves qualified deliverability, subject to rights",
+      "evidence_to_elicit": "Third-party supply terms, affiliate unencumbered production, truck/ship performance",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "FEED_RIGHTS",
+      "target": "Rights-eligibility fractions (relative multiplier)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.72,
+        "mode": 1.0,
+        "max": 1.1
+      },
+      "latent_loadings": {
+        "SUPPLY": 0.58,
+        "POLICY": 0.35,
+        "PARTNER": 0.12
+      },
+      "time_structure": "persistent",
+      "economic_interpretation": "Supply may exist physically without unrestricted project sales rights",
+      "evidence_to_elicit": "Signed contracts, diversion/exceptions, product ownership and affiliate allocation",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "FEED_SPEC",
+      "target": "Input spec-pass fractions (relative multiplier)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.82,
+        "mode": 1.0,
+        "max": 1.06
+      },
+      "latent_loadings": {
+        "SUPPLY": 0.52,
+        "TECH": 0.43
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Chemistry and impurity profiles determine actually usable feed",
+      "evidence_to_elicit": "Assay series, feed variability, incoming QA rejection statistics",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "RECOVERY_OWN",
+      "target": "Owned processing recovery (absolute fraction)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.8,
+        "mode": 0.91,
+        "max": 0.96
+      },
+      "latent_loadings": {
+        "TECH": 0.78,
+        "SUPPLY": 0.22
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Engineering yield conditional on chemistry and commissioning",
+      "evidence_to_elicit": "Pilot mass balance, pilot-scale trials, engineering scale-up recovery",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "RECOVERY_PARTNER",
+      "target": "Partner processing recovery (absolute fraction)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.78,
+        "mode": 0.88,
+        "max": 0.94
+      },
+      "latent_loadings": {
+        "PARTNER": 0.59,
+        "TECH": 0.38,
+        "SUPPLY": 0.17
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Partner conversion performance subject to common processing and feedstock factors",
+      "evidence_to_elicit": "Partner guarantees, process test results, reject and rework records",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "ACCEPT_OWN",
+      "target": "Owned route customer acceptance (absolute fraction)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.68,
+        "mode": 0.92,
+        "max": 0.985
+      },
+      "latent_loadings": {
+        "TECH": 0.53,
+        "DEMAND": 0.36,
+        "SUPPLY": 0.12
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Customer qualification conditional on process consistency and buyer acceptance",
+      "evidence_to_elicit": "Customer specification, test cadence, qualification pass data",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "ACCEPT_PARTNER",
+      "target": "Partner route customer acceptance (absolute fraction)",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.72,
+        "mode": 0.9,
+        "max": 0.975
+      },
+      "latent_loadings": {
+        "PARTNER": 0.48,
+        "DEMAND": 0.32,
+        "TECH": 0.25
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Partnership route acceptance not independent of own customer demand",
+      "evidence_to_elicit": "Customer PPAP/validation status, partner quality certifications",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "OWN_DELAY",
+      "target": "Incremental owned commissioning delay, integer years",
+      "distribution": "categorical",
+      "parameters": {
+        "values": [
+          0,
+          1,
+          2
+        ],
+        "probabilities": [
+          0.55,
+          0.3,
+          0.15
+        ]
+      },
+      "latent_loadings": {
+        "TECH": -0.72,
+        "POLICY": -0.22,
+        "MACRO": -0.13
+      },
+      "time_structure": "project-event",
+      "economic_interpretation": "Technical or permitting shock can jointly delay production and reduce recovery",
+      "evidence_to_elicit": "Permitting critical path, equipment deliveries, integrated construction schedule",
+      "additional_notes": "Higher latent value corresponds to a longer delay",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "PARTNER_DELAY",
+      "target": "Incremental partner route readiness delay, integer years",
+      "distribution": "categorical",
+      "parameters": {
+        "values": [
+          0,
+          1,
+          2
+        ],
+        "probabilities": [
+          0.72,
+          0.21,
+          0.07
+        ]
+      },
+      "latent_loadings": {
+        "PARTNER": -0.72,
+        "POLICY": -0.18,
+        "TECH": -0.18
+      },
+      "time_structure": "project-event",
+      "economic_interpretation": "Partner commissioning is correlated with access and contracted capacity",
+      "evidence_to_elicit": "Third-party plant completion, ramp schedules, reserved slot contract",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "PREMIUM_USDKG",
+      "target": "Incremental non-China premium versus deterministic annual curve, $/kg",
+      "distribution": "triangular",
+      "parameters": {
+        "min": -13.0,
+        "mode": 0.0,
+        "max": 17.0
+      },
+      "latent_loadings": {
+        "POLICY": 0.62,
+        "DEMAND": 0.34,
+        "COMP": -0.39
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Supply-security premium depends on policy and commercial demand; competitor entry separately affects premium",
+      "evidence_to_elicit": "Executable contracts, non-China premium evidence, price benchmarks",
+      "additional_notes": "Competitor event impact is an additional specified conditional shock",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "DEMAND_MULT",
+      "target": "Qualified external project demand relative to baseline",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.68,
+        "mode": 1.0,
+        "max": 1.27
+      },
+      "latent_loadings": {
+        "DEMAND": 0.74,
+        "MACRO": 0.22,
+        "COMP": -0.21
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Real customer order volume and market share; not equivalent to qualification yield",
+      "evidence_to_elicit": "Backlog, LOIs versus firm purchase orders, customer qualification roadmap",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "COMPETITOR_ENTRY",
+      "target": "New incremental competing qualified capacity appears",
+      "distribution": "bernoulli",
+      "parameters": {
+        "p_true": 0.65
+      },
+      "latent_loadings": {
+        "COMP": 0.77,
+        "POLICY": -0.26
+      },
+      "time_structure": "project-event",
+      "economic_interpretation": "Competitor additional capacity can compress premium and achievable sales",
+      "evidence_to_elicit": "Competitor commissioning, customer qualifications, signed contracts",
+      "additional_notes": "If no entry, there is no *incremental* competitor shock beyond baked-in base price path",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "COMPETITOR_YEAR",
+      "target": "Year incremental competitor enters, conditional on entry",
+      "distribution": "categorical",
+      "parameters": {
+        "values": [
+          2028,
+          2030,
+          2033
+        ],
+        "probabilities": [
+          0.25,
+          0.5,
+          0.25
+        ]
+      },
+      "latent_loadings": {
+        "COMP": -0.68,
+        "POLICY": 0.24
+      },
+      "time_structure": "project-event",
+      "economic_interpretation": "Earlier entry leads to earlier additional price and market-share effects",
+      "evidence_to_elicit": "Competitor facility milestones, qualification timeline",
+      "additional_notes": "Only used when COMPETITOR_ENTRY is true",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "PARTNER_GATE",
+      "target": "Partner is accessible and compliant at Q4 2027 gate",
+      "distribution": "bernoulli",
+      "parameters": {
+        "p_true": 0.86
+      },
+      "latent_loadings": {
+        "PARTNER": 0.78,
+        "POLICY": 0.3
+      },
+      "time_structure": "observed_at_gate",
+      "economic_interpretation": "Partner access changes feasible staged choices",
+      "evidence_to_elicit": "Legally binding capacity reservation and compliance approval",
+      "additional_notes": "Known to decision owner by the gate under case-study assumption",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "PARTNER_CAP",
+      "target": "Partner effective capacity multiplier",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.5,
+        "mode": 1.0,
+        "max": 1.05
+      },
+      "latent_loadings": {
+        "PARTNER": 0.77,
+        "TECH": 0.2
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Partner nameplate is not guaranteed qualified throughput",
+      "evidence_to_elicit": "Committed slots, plant uptime, utilization and production history",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "PARTNER_DISRUPTION",
+      "target": "Partner suffers multi-year service disruption after gate",
+      "distribution": "bernoulli",
+      "parameters": {
+        "p_true": 0.14
+      },
+      "latent_loadings": {
+        "PARTNER": -0.71,
+        "POLICY": -0.24
+      },
+      "time_structure": "future-event",
+      "economic_interpretation": "Loss after gate affects fee exposure and downstream qualification",
+      "evidence_to_elicit": "Partner force-majeure, credit, operating availability, contract remedies",
+      "additional_notes": "Occurrence year conditional model assumption: 2031 in scenario tests",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "CAPEX_MULT",
+      "target": "Incremental owned CAPEX and pilot CAPEX cost multiplier",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.88,
+        "mode": 1.0,
+        "max": 1.32
+      },
+      "latent_loadings": {
+        "TECH": -0.41,
+        "MACRO": 0.52,
+        "POLICY": -0.16
+      },
+      "time_structure": "project-event",
+      "economic_interpretation": "Execution and inflation drivers create CAPEX and delay coupling",
+      "evidence_to_elicit": "EPC bid, contingency, equipment cost and owner cost estimate",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "PARTNER_TOLL_MULT",
+      "target": "Third-party variable tolling cost multiplier",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.9,
+        "mode": 1.0,
+        "max": 1.24
+      },
+      "latent_loadings": {
+        "PARTNER": -0.41,
+        "MACRO": 0.48
+      },
+      "time_structure": "persistent",
+      "economic_interpretation": "Partner capacity scarcity and macro cost pressure affect variable fees",
+      "evidence_to_elicit": "Negotiated tolling fee/indexation and commercial term sheet",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "OWN_UTIL_MULT",
+      "target": "Owned route ramp utilization multiplier",
+      "distribution": "triangular",
+      "parameters": {
+        "min": 0.67,
+        "mode": 1.0,
+        "max": 1.08
+      },
+      "latent_loadings": {
+        "TECH": 0.64,
+        "SUPPLY": 0.22
+      },
+      "time_structure": "persistent+annual",
+      "economic_interpretation": "Operating ramp covaries with execution maturity and feedstock",
+      "evidence_to_elicit": "Measured utilization, uptime, maintenance and shift schedules",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    },
+    {
+      "id": "SITE_GATE",
+      "target": "Owned expansion site approved at gate",
+      "distribution": "bernoulli",
+      "parameters": {
+        "p_true": 0.91
+      },
+      "latent_loadings": {
+        "TECH": 0.3,
+        "POLICY": 0.52
+      },
+      "time_structure": "observed_at_gate",
+      "economic_interpretation": "A binding legal feasibility constraint, not a cost penalty",
+      "evidence_to_elicit": "Permits, environmental/safety obligations and local approvals",
+      "additional_notes": "",
+      "class": "A — illustrative, not estimated or calibrated"
+    }
+  ],
+  "competing_supply_conditional_impact": {
+    "premium_usd_per_kg_additional": -7.0,
+    "qualified_demand_multiplier_additional": 0.88,
+    "starts_at_entry_year": true,
+    "note": "Only incremental competitor shock; base price curve already includes any assumed trend. Do not double-count with structural premium driver."
+  },
+  "partner_disruption_impact": {
+    "illustrative_year": 2031,
+    "capacity_multiplier_from_event_year": 0.25,
+    "reservation_fees_continue": true,
+    "note": "Commercial fee/cure rights are unverified; this stress assumes fees continue while capacity falls."
+  },
+  "observation_structure": {
+    "D0_2026_12_31": [
+      "Known deterministic engineering and contract baseline, probabilities elicited; future path unknown"
+    ],
+    "D1_2027_12_31_observed": [
+      "PARTNER_GATE",
+      "SITE_GATE",
+      "Pilot test outcomes if actually available and defined in a future observation model"
+    ],
+    "D1_still_uncertain": [
+      "FEED_GROSS",
+      "FEED_RIGHTS",
+      "FEED_SPEC",
+      "RECOVERY_OWN",
+      "RECOVERY_PARTNER",
+      "ACCEPT_OWN",
+      "ACCEPT_PARTNER",
+      "OWN_DELAY",
+      "PARTNER_DELAY",
+      "PREMIUM_USDKG",
+      "DEMAND_MULT",
+      "COMPETITOR_ENTRY",
+      "COMPETITOR_YEAR",
+      "PARTNER_CAP",
+      "PARTNER_DISRUPTION",
+      "CAPEX_MULT",
+      "PARTNER_TOLL_MULT",
+      "OWN_UTIL_MULT"
+    ],
+    "policy_rule": "At the Q4 2027 gate use only D1 observed facts plus D1 conditional forecasts. Do not optimize on realized 2028-2036 outcomes. Report hindsight/oracle branch choice only as a perfect-information diagnostic."
+  },
+  "temporal_model_for_future_monte_carlo": {
+    "persistent_loadings": "Shared latent factors drawn once per simulated path and shared across years and strategies.",
+    "annual_shocks": "For persistent+annual variables use Gaussian AR(1) idiosyncratic innovation with rho 0.65 and 0.70 persistent / 0.30 annual latent variance weight, then remap through marginals. These are provisional, not sampled in the current scenario adapter.",
+    "event_rules": "Discrete project events are single path-level events. Delays shift route start years but never reverse completed years; competing supply event changes premium and demand from its online year; partner outage occurs after D1; feasibility at D1 only uses facts known then.",
+    "nonanticipativity": "Every S0/S1/S2/S3 alternative faces the same exogenous price, competitor, demand and feedstock realization per trial. Route-specific recovery, acceptance, commissioning, and partner exposure differ but share structural risk factors."
+  },
+  "uncertainty_hierarchy": {
+    "decisions": [
+      "S0/S1/S2 at D0",
+      "S3: Expand/Hold/Abandon at D1"
+    ],
+    "uncertain_roots": [
+      "TECH",
+      "SUPPLY",
+      "DEMAND",
+      "POLICY",
+      "PARTNER",
+      "COMP",
+      "MACRO"
+    ],
+    "mediators": [
+      "feed eligibility",
+      "spec acceptance",
+      "processing recovery",
+      "ramp throughput",
+      "customer qualified acceptance",
+      "competitor-adjusted premium/demand",
+      "partner deliverable capacity"
+    ],
+    "economic_outputs": [
+      "qualified sales t",
+      "incremental free cash flow USD M",
+      "NPV USD M",
+      "peak funding need USD M",
+      "late delivery years",
+      "S3 feasibility and action"
+    ]
+  },
+  "explicit_exclusions": [
+    "No claim of a real-valued covariance fit to USAR data",
+    "No product- or element-specific oxide basket",
+    "No legally verified contract cash-payoff function",
+    "No jurisdiction-specific tax modelling",
+    "No Monte Carlo NPV results or EVPI/EVSI yet",
+    "No assumption the realized future is known at D1"
+  ]
+}

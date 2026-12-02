@@ -1,0 +1,15 @@
+PASSED 2172 representative assertions (plus sampled row-level checks)
+PASS 20 uncertainty drivers validated
+PASS 7 independent latent root factors
+PASS V1 deterministic engine is executable
+PASS Reproducible joint scenario generation
+PASS Nonnegative restricted Phase I stream
+PASS No ineligible feed consumed
+PASS All sampled mass balance and cash flow identities verified
+PASS Held-out evaluation 100 paths
+PASS Hindsight oracle is pathwise upper bound
+PASS Signal policy trained using only D1 observable groups and feasible actions
+PASS No NaN valuations
+PASS Final held-out sample has 2,000 scenarios
+PASS Unavailable partner access forces abandonment
+PASS Expand never violates gate feasibility

@@ -1,0 +1,52 @@
+test_01_baseline_exactly_zero (test_model.ModelTests.test_01_baseline_exactly_zero) ... ok
+test_02_all_strategies_have_full_years (test_model.ModelTests.test_02_all_strategies_have_full_years) ... ok
+test_03_physical_mass_capacity_and_demand_reconcile (test_model.ModelTests.test_03_physical_mass_capacity_and_demand_reconcile) ... ok
+test_04_noneligible_phase1_not_counted_as_supply (test_model.ModelTests.test_04_noneligible_phase1_not_counted_as_supply) ... ok
+test_05_zero_rights_prevents_supply (test_model.ModelTests.test_05_zero_rights_prevents_supply) ... ok
+test_06_fee_charged_when_plant_idle (test_model.ModelTests.test_06_fee_charged_when_plant_idle) ... ok
+test_07_annual_accounting_bridge (test_model.ModelTests.test_07_annual_accounting_bridge) ... ok
+test_08_present_value_independently_recomputed (test_model.ModelTests.test_08_present_value_independently_recomputed) ... ok
+test_09_sales_kg_to_million_conversion (test_model.ModelTests.test_09_sales_kg_to_million_conversion) ... ok
+test_10_no_sales_before_commissioning (test_model.ModelTests.test_10_no_sales_before_commissioning) ... ok
+test_11_utilization_uses_first_year_ramp (test_model.ModelTests.test_11_utilization_uses_first_year_ramp) ... ok
+test_12_gate_identical_sunk_before_choice (test_model.ModelTests.test_12_gate_identical_sunk_before_choice) ... ok
+test_13_gate_argmax_only_feasible_future_values (test_model.ModelTests.test_13_gate_argmax_only_feasible_future_values) ... ok
+test_14_gate_capital_constraint_excludes_expansion (test_model.ModelTests.test_14_gate_capital_constraint_excludes_expansion) ... ok
+test_15_gate_compliance_blocks_partner_related_actions (test_model.ModelTests.test_15_gate_compliance_blocks_partner_related_actions) ... ok
+test_16_tax_loss_no_negative_tax_credit (test_model.ModelTests.test_16_tax_loss_no_negative_tax_credit) ... ok
+test_17_depreciation_no_earlier_than_service (test_model.ModelTests.test_17_depreciation_no_earlier_than_service) ... ok
+test_18_terminal_value_and_nwc_release_once (test_model.ModelTests.test_18_terminal_value_and_nwc_release_once) ... ok
+test_19_100percent_quality_zero_qualification_restricts_sales (test_model.ModelTests.test_19_100percent_quality_zero_qualification_restricts_sales) ... ok
+test_20_healthy_price_and_premium_monotonic_with_fixed_dispatch (test_model.ModelTests.test_20_healthy_price_and_premium_monotonic_with_fixed_dispatch) ... ok
+test_21_variable_cost_increase_weakens_value (test_model.ModelTests.test_21_variable_cost_increase_weakens_value) ... ok
+test_22_partner_and_owned_use_same_source_pools_not_simultaneous (test_model.ModelTests.test_22_partner_and_owned_use_same_source_pools_not_simultaneous) ... ok
+test_23_offtake_floor_algebra_isolated (test_model.ModelTests.test_23_offtake_floor_algebra_isolated) ... ok
+test_24_zero_variance_reproduction (test_model.ModelTests.test_24_zero_variance_reproduction) ... ok
+test_25_validation_rejects_invalid_rights (test_model.ModelTests.test_25_validation_rejects_invalid_rights) ... ok
+test_26_all_sensitivities_resolve (test_model.ModelTests.test_26_all_sensitivities_resolve) ... ok
+test_27_no_foregone_feed_cost_if_none_consumed (test_model.ModelTests.test_27_no_foregone_feed_cost_if_none_consumed) ... ok
+test_28_both_quality_and_rights_multiply (test_model.ModelTests.test_28_both_quality_and_rights_multiply) ... ok
+test_01_driver_count_and_unique_ids (test_uncertainty.UncertaintyTests.test_01_driver_count_and_unique_ids) ... ok
+test_02_latent_matrix_symmetric_unit_diagonal (test_uncertainty.UncertaintyTests.test_02_latent_matrix_symmetric_unit_diagonal) ... ok
+test_03_latent_matrix_psd_by_gram_quadratic_form (test_uncertainty.UncertaintyTests.test_03_latent_matrix_psd_by_gram_quadratic_form) ... ok
+test_04_causally_intended_signs (test_uncertainty.UncertaintyTests.test_04_causally_intended_signs) ... ok
+test_05_marginal_quantile_bounds (test_uncertainty.UncertaintyTests.test_05_marginal_quantile_bounds) ... ok
+test_06_marginal_inverse_triangle_mode (test_uncertainty.UncertaintyTests.test_06_marginal_inverse_triangle_mode) ... ok
+test_07_sample_reproducible (test_uncertainty.UncertaintyTests.test_07_sample_reproducible) ... ok
+test_08_sampled_latent_correlations_match_analytical (test_uncertainty.UncertaintyTests.test_08_sampled_latent_correlations_match_analytical) ... ok
+test_09_base_stress_reproduces_exact_engine_results (test_uncertainty.UncertaintyTests.test_09_base_stress_reproduces_exact_engine_results) ... ok
+test_10_phase1_never_becomes_eligible_in_stress (test_uncertainty.UncertaintyTests.test_10_phase1_never_becomes_eligible_in_stress) ... ok
+test_11_competition_no_pregame_effect_and_after_year_dual_effect (test_uncertainty.UncertaintyTests.test_11_competition_no_pregame_effect_and_after_year_dual_effect) ... ok
+test_12_joint_delay_shifts_commissioning_and_service (test_uncertainty.UncertaintyTests.test_12_joint_delay_shifts_commissioning_and_service) ... ok
+test_13_partner_failure_prevents_output_but_fees_still_accrue (test_uncertainty.UncertaintyTests.test_13_partner_failure_prevents_output_but_fees_still_accrue) ... ok
+test_14_late_partner_disruption_reduces_volume_not_backdates (test_uncertainty.UncertaintyTests.test_14_late_partner_disruption_reduces_volume_not_backdates) ... ok
+test_15_no_future_information_to_2027_gate (test_uncertainty.UncertaintyTests.test_15_no_future_information_to_2027_gate) ... ok
+test_16_gate_observes_partner_access (test_uncertainty.UncertaintyTests.test_16_gate_observes_partner_access) ... ok
+test_17_stress_mass_and_cashflow_invariants (test_uncertainty.UncertaintyTests.test_17_stress_mass_and_cashflow_invariants) ... ok
+test_18_no_probability_or_risk_metrics_reported (test_uncertainty.UncertaintyTests.test_18_no_probability_or_risk_metrics_reported) ... ok
+test_19_random_states_run_without_invalid_inputs (test_uncertainty.UncertaintyTests.test_19_random_states_run_without_invalid_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.317s
+
+OK
